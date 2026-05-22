@@ -1,0 +1,18 @@
+{
+  "name": "openclaw-pioneer-provider",
+  "version": "0.1.0",
+  "type": "module",
+  "private": false,
+  "main": "index.js",
+  "scripts": {
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.5.19"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}

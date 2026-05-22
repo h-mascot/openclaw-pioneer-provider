@@ -1,0 +1,39 @@
+{
+  "id": "pioneer",
+  "name": "Pioneer Provider",
+  "description": "OpenClaw provider for Pioneer OpenAI- and Anthropic-compatible model endpoints.",
+  "activation": {
+    "onStartup": true
+  },
+  "contracts": {
+    "providers": [
+      "pioneer"
+    ]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "baseUrl": {
+        "type": "string",
+        "description": "Pioneer compatibility base URL. Defaults to https://api.pioneer.ai/v1."
+      },
+      "modelDiscovery": {
+        "type": "boolean",
+        "description": "Whether the plugin should discover models from /v1/models when an API key is available."
+      },
+      "defaultContextWindow": {
+        "type": "number",
+        "description": "Fallback context window for discovered models."
+      },
+      "defaultMaxTokens": {
+        "type": "number",
+        "description": "Fallback max output token budget for discovered models."
+      },
+      "store": {
+        "type": "boolean",
+        "description": "Whether Pioneer may persist inference payloads. Defaults to false for development/privacy."
+      }
+    }
+  }
+}
